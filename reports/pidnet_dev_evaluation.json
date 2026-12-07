@@ -1,0 +1,477 @@
+{
+  "evaluation": "validation_threshold_selection",
+  "manifest": "C:\\Users\\diyac\\Documents\\Minor Project Sem VII\\FLAME-TS\\reports\\phase3_split\\dev_manifest.csv",
+  "split": "dev",
+  "checkpoint": "C:\\Users\\diyac\\Documents\\Minor Project Sem VII\\FLAME-TS\\checkpoints\\pidnet_flame3\\best.pt",
+  "checkpoint_epoch": 39,
+  "pseudolabel_dir": "C:\\Users\\diyac\\Documents\\Minor Project Sem VII\\FLAME-TS\\reports\\phase3_pseudolabels\\full",
+  "device": "cuda",
+  "batch_size": 2,
+  "shuffle": false,
+  "candidate_thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "selection_metric": "fire_dice",
+  "selected_threshold": 0.2,
+  "selected_validation_score": 0.29278242229690954,
+  "metrics_by_threshold": {
+    "0.1": {
+      "fire_only": {
+        "iou": 0.20635002304481478,
+        "dice": 0.28780088852969576,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.08333333333333333,
+        "images_with_false_positive": 1,
+        "images": 12,
+        "pixel_false_positive_rate": 1.4495849609375e-05
+      },
+      "global_pixel": {
+        "iou": 0.2758169461134782,
+        "dice": 0.4323769909996877,
+        "precision": 0.4271020305137985,
+        "recall": 0.43778387857183926,
+        "confusion_counts": {
+          "tp": 60915,
+          "fp": 81709,
+          "fn": 78229,
+          "tn": 24682827
+        }
+      },
+      "per_image_average": {
+        "iou": 0.20317540730566377,
+        "dice": 0.2833731825523158,
+        "scored_images_excluding_both_empty": 65
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 22,
+        "both_empty": 11,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 11,
+          "No Fire": 11
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 11
+        }
+      }
+    },
+    "0.2": {
+      "fire_only": {
+        "iou": 0.21367886917994006,
+        "dice": 0.29278242229690954,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.28212927756653994,
+        "dice": 0.4400948991696323,
+        "precision": 0.48527399040210667,
+        "recall": 0.4026116828609211,
+        "confusion_counts": {
+          "tp": 56021,
+          "fp": 59421,
+          "fn": 83123,
+          "tn": 24705115
+        }
+      },
+      "per_image_average": {
+        "iou": 0.21367886917994006,
+        "dice": 0.29278242229690954,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 30,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 18,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.3": {
+      "fire_only": {
+        "iou": 0.215891398226793,
+        "dice": 0.2923757229808678,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.2819841099420228,
+        "dice": 0.43991826069478407,
+        "precision": 0.5270508909937389,
+        "recall": 0.37750819295118726,
+        "confusion_counts": {
+          "tp": 52528,
+          "fp": 47136,
+          "fn": 86616,
+          "tn": 24717400
+        }
+      },
+      "per_image_average": {
+        "iou": 0.215891398226793,
+        "dice": 0.2923757229808678,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 31,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 19,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.4": {
+      "fire_only": {
+        "iou": 0.21536655425597095,
+        "dice": 0.28986354584483814,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.27828615698999587,
+        "dice": 0.43540510153889395,
+        "precision": 0.5597840816695275,
+        "recall": 0.35624964066003567,
+        "confusion_counts": {
+          "tp": 49570,
+          "fp": 38982,
+          "fn": 89574,
+          "tn": 24725554
+        }
+      },
+      "per_image_average": {
+        "iou": 0.21536655425597095,
+        "dice": 0.28986354584483814,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 32,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 20,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.5": {
+      "fire_only": {
+        "iou": 0.21440160795920665,
+        "dice": 0.2876104618624798,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.27238903889105953,
+        "dice": 0.42815370231176786,
+        "precision": 0.5909240423055513,
+        "recall": 0.33568820789972975,
+        "confusion_counts": {
+          "tp": 46709,
+          "fp": 32335,
+          "fn": 92435,
+          "tn": 24732201
+        }
+      },
+      "per_image_average": {
+        "iou": 0.21440160795920665,
+        "dice": 0.2876104618624798,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 34,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 22,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.6": {
+      "fire_only": {
+        "iou": 0.20956107973982877,
+        "dice": 0.28136542549364374,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.26360287456972037,
+        "dice": 0.4172242401070541,
+        "precision": 0.6227174161150423,
+        "recall": 0.31370378888058414,
+        "confusion_counts": {
+          "tp": 43650,
+          "fp": 26446,
+          "fn": 95494,
+          "tn": 24738090
+        }
+      },
+      "per_image_average": {
+        "iou": 0.20956107973982877,
+        "dice": 0.28136542549364374,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 34,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 22,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.7": {
+      "fire_only": {
+        "iou": 0.19943838611250722,
+        "dice": 0.2686870466755265,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.25183438319060697,
+        "dice": 0.40234456981241445,
+        "precision": 0.6602217193086031,
+        "recall": 0.2893333524981314,
+        "confusion_counts": {
+          "tp": 40259,
+          "fp": 20719,
+          "fn": 98885,
+          "tn": 24743817
+        }
+      },
+      "per_image_average": {
+        "iou": 0.19943838611250722,
+        "dice": 0.2686870466755265,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 35,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 23,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.8": {
+      "fire_only": {
+        "iou": 0.18299598025393213,
+        "dice": 0.24711449524111823,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.235140087327165,
+        "dice": 0.38075047476761376,
+        "precision": 0.7102985338279456,
+        "recall": 0.2600830793997585,
+        "confusion_counts": {
+          "tp": 36189,
+          "fp": 14760,
+          "fn": 102955,
+          "tn": 24749776
+        }
+      },
+      "per_image_average": {
+        "iou": 0.18299598025393213,
+        "dice": 0.24711449524111823,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 35,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 23,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    },
+    "0.9": {
+      "fire_only": {
+        "iou": 0.15783379349303986,
+        "dice": 0.21430806067546754,
+        "scored_images": 64
+      },
+      "no_fire": {
+        "image_false_positive_rate": 0.0,
+        "images_with_false_positive": 0,
+        "images": 12,
+        "pixel_false_positive_rate": 0.0
+      },
+      "global_pixel": {
+        "iou": 0.201513673198363,
+        "dice": 0.33543300870134046,
+        "precision": 0.778866046877046,
+        "recall": 0.2137425975967343,
+        "confusion_counts": {
+          "tp": 29741,
+          "fp": 8444,
+          "fn": 109403,
+          "tn": 24756092
+        }
+      },
+      "per_image_average": {
+        "iou": 0.15783379349303986,
+        "dice": 0.21430806067546754,
+        "scored_images_excluding_both_empty": 64
+      },
+      "counts": {
+        "samples": 76,
+        "fire_samples": 64,
+        "no_fire_samples": 12,
+        "empty_ground_truth": 12,
+        "empty_prediction": 40,
+        "both_empty": 12,
+        "empty_ground_truth_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        },
+        "empty_prediction_by_label": {
+          "Fire": 28,
+          "No Fire": 12
+        },
+        "both_empty_by_label": {
+          "Fire": 0,
+          "No Fire": 12
+        }
+      }
+    }
+  }
+}

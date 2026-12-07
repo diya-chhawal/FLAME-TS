@@ -1,0 +1,1824 @@
+{
+  "metadata": "C:\\Users\\diyac\\Documents\\Minor Project Sem VII\\FLAME-TS\\reports\\phase3_pseudolabels\\full\\metadata.csv",
+  "split_manifest": "C:\\Users\\diyac\\Documents\\Minor Project Sem VII\\FLAME-TS\\reports\\phase3_split\\split_manifest.csv",
+  "included_splits": [
+    "train",
+    "validation"
+  ],
+  "excluded_splits": [
+    "test"
+  ],
+  "selection": "Fire samples with successful SAM masks, split verified against the split manifest.",
+  "overall": {
+    "sample_count": 521,
+    "image_dimensions_px": {
+      "width": 640,
+      "height": 512
+    },
+    "aggregate_sam_to_thermal_area_ratio": 0.32136366217268025,
+    "measurements": {
+      "thermal_candidate_pixels": {
+        "count": 521,
+        "mean": 7639.696737044146,
+        "median": 4331.0,
+        "min": 153.0,
+        "max": 38344.0
+      },
+      "sam_pixels": {
+        "count": 521,
+        "mean": 2455.1209213051825,
+        "median": 1230.0,
+        "min": 58.0,
+        "max": 22290.0
+      },
+      "sam_area_percent": {
+        "count": 521,
+        "mean": 0.7492434452225288,
+        "median": 0.3753662109375,
+        "min": 0.0177001953125,
+        "max": 6.8023681640625
+      },
+      "thermal_candidate_area_percent": {
+        "count": 521,
+        "mean": 2.331450420240523,
+        "median": 1.32171630859375,
+        "min": 0.04669189453125,
+        "max": 11.70166015625
+      },
+      "sam_to_thermal_area_ratio": {
+        "count": 521,
+        "mean": 0.31992648778306637,
+        "median": 0.2862644415917843,
+        "min": 0.020898133748055988,
+        "max": 1.2303929696567732
+      },
+      "thermal_bbox_width_px": {
+        "count": 521,
+        "mean": 488.0902111324376,
+        "median": 507.0,
+        "min": 104.0,
+        "max": 640.0
+      },
+      "thermal_bbox_height_px": {
+        "count": 521,
+        "mean": 185.88291746641076,
+        "median": 178.0,
+        "min": 10.0,
+        "max": 408.0
+      },
+      "sam_bbox_width_px": {
+        "count": 521,
+        "mean": 83.99232245681382,
+        "median": 64.0,
+        "min": 10.0,
+        "max": 425.0
+      },
+      "sam_bbox_height_px": {
+        "count": 521,
+        "mean": 47.854126679462574,
+        "median": 42.0,
+        "min": 5.0,
+        "max": 209.0
+      }
+    },
+    "empty_masks": {
+      "thermal_candidate_empty": 0,
+      "sam_empty": 0,
+      "thermal_nonempty_but_sam_empty": 0
+    },
+    "flag_counts": {
+      "sam_retains_under_10pct": 36,
+      "sam_area_under_0_1pct": 92,
+      "thermal_nonempty_sam_empty": 0
+    }
+  },
+  "by_split": {
+    "train": {
+      "sample_count": 427,
+      "image_dimensions_px": {
+        "width": 640,
+        "height": 512
+      },
+      "aggregate_sam_to_thermal_area_ratio": 0.32346498469786045,
+      "measurements": {
+        "thermal_candidate_pixels": {
+          "count": 427,
+          "mean": 8474.882903981264,
+          "median": 4676.0,
+          "min": 349.0,
+          "max": 38344.0
+        },
+        "sam_pixels": {
+          "count": 427,
+          "mean": 2741.3278688524592,
+          "median": 1458.0,
+          "min": 58.0,
+          "max": 22290.0
+        },
+        "sam_area_percent": {
+          "count": 427,
+          "mean": 0.8365868740394468,
+          "median": 0.44494628906250006,
+          "min": 0.0177001953125,
+          "max": 6.8023681640625
+        },
+        "thermal_candidate_area_percent": {
+          "count": 427,
+          "mean": 2.586329011224751,
+          "median": 1.427001953125,
+          "min": 0.10650634765625,
+          "max": 11.70166015625
+        },
+        "sam_to_thermal_area_ratio": {
+          "count": 427,
+          "mean": 0.3157315821153938,
+          "median": 0.27866389274156267,
+          "min": 0.020898133748055988,
+          "max": 1.2303929696567732
+        },
+        "thermal_bbox_width_px": {
+          "count": 427,
+          "mean": 491.4847775175644,
+          "median": 517.0,
+          "min": 141.0,
+          "max": 640.0
+        },
+        "thermal_bbox_height_px": {
+          "count": 427,
+          "mean": 187.55503512880563,
+          "median": 180.0,
+          "min": 10.0,
+          "max": 408.0
+        },
+        "sam_bbox_width_px": {
+          "count": 427,
+          "mean": 89.28103044496487,
+          "median": 68.0,
+          "min": 10.0,
+          "max": 425.0
+        },
+        "sam_bbox_height_px": {
+          "count": 427,
+          "mean": 50.622950819672134,
+          "median": 44.0,
+          "min": 5.0,
+          "max": 209.0
+        }
+      },
+      "empty_masks": {
+        "thermal_candidate_empty": 0,
+        "sam_empty": 0,
+        "thermal_nonempty_but_sam_empty": 0
+      },
+      "flag_counts": {
+        "sam_retains_under_10pct": 30,
+        "sam_area_under_0_1pct": 77,
+        "thermal_nonempty_sam_empty": 0
+      }
+    },
+    "validation": {
+      "sample_count": 94,
+      "image_dimensions_px": {
+        "width": 640,
+        "height": 512
+      },
+      "aggregate_sam_to_thermal_area_ratio": 0.3003289009618071,
+      "measurements": {
+        "thermal_candidate_pixels": {
+          "count": 94,
+          "mean": 3845.81914893617,
+          "median": 2824.0,
+          "min": 153.0,
+          "max": 13031.0
+        },
+        "sam_pixels": {
+          "count": 94,
+          "mean": 1155.0106382978724,
+          "median": 768.5,
+          "min": 86.0,
+          "max": 7359.0
+        },
+        "sam_area_percent": {
+          "count": 94,
+          "mean": 0.35248127389461437,
+          "median": 0.234527587890625,
+          "min": 0.0262451171875,
+          "max": 2.24578857421875
+        },
+        "thermal_candidate_area_percent": {
+          "count": 94,
+          "mean": 1.1736508633228058,
+          "median": 0.86181640625,
+          "min": 0.04669189453125,
+          "max": 3.9767456054687496
+        },
+        "sam_to_thermal_area_ratio": {
+          "count": 94,
+          "mean": 0.3389820699117495,
+          "median": 0.32437733606853203,
+          "min": 0.0658008658008658,
+          "max": 1.0326797385620916
+        },
+        "thermal_bbox_width_px": {
+          "count": 94,
+          "mean": 472.67021276595744,
+          "median": 483.5,
+          "min": 104.0,
+          "max": 640.0
+        },
+        "thermal_bbox_height_px": {
+          "count": 94,
+          "mean": 178.2872340425532,
+          "median": 173.5,
+          "min": 11.0,
+          "max": 360.0
+        },
+        "sam_bbox_width_px": {
+          "count": 94,
+          "mean": 59.96808510638298,
+          "median": 50.0,
+          "min": 13.0,
+          "max": 206.0
+        },
+        "sam_bbox_height_px": {
+          "count": 94,
+          "mean": 35.276595744680854,
+          "median": 28.5,
+          "min": 8.0,
+          "max": 98.0
+        }
+      },
+      "empty_masks": {
+        "thermal_candidate_empty": 0,
+        "sam_empty": 0,
+        "thermal_nonempty_but_sam_empty": 0
+      },
+      "flag_counts": {
+        "sam_retains_under_10pct": 6,
+        "sam_area_under_0_1pct": 15,
+        "thermal_nonempty_sam_empty": 0
+      }
+    }
+  },
+  "flagged_samples": {
+    "sam_retains_less_than_10_percent_of_thermal": [
+      {
+        "sample_id": "00037",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.049429657794676805,
+        "sam_area_percent": 0.24200439453125
+      },
+      {
+        "sample_id": "00074",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.030325334903577212,
+        "sam_area_percent": 0.0628662109375
+      },
+      {
+        "sample_id": "00092",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.07311648596052266,
+        "sam_area_percent": 0.1605224609375
+      },
+      {
+        "sample_id": "00106",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.059147180192572216,
+        "sam_area_percent": 0.0262451171875
+      },
+      {
+        "sample_id": "00156",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.06603433785568495,
+        "sam_area_percent": 0.1678466796875
+      },
+      {
+        "sample_id": "00170",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.04460854169365635,
+        "sam_area_percent": 0.31524658203125
+      },
+      {
+        "sample_id": "00192",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08594933968391427,
+        "sam_area_percent": 0.12115478515625001
+      },
+      {
+        "sample_id": "00233",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.0945179584120983,
+        "sam_area_percent": 0.030517578125
+      },
+      {
+        "sample_id": "00241",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.07947488404999607,
+        "sam_area_percent": 0.30853271484375
+      },
+      {
+        "sample_id": "00255",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.04451328876569379,
+        "sam_area_percent": 0.08331298828125
+      },
+      {
+        "sample_id": "00265",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.05237925432861841,
+        "sam_area_percent": 0.40344238281249994
+      },
+      {
+        "sample_id": "00279",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08115358819584172,
+        "sam_area_percent": 0.03692626953125
+      },
+      {
+        "sample_id": "00294",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.06836248012718601,
+        "sam_area_percent": 0.03936767578125
+      },
+      {
+        "sample_id": "00296",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08861275208800162,
+        "sam_area_percent": 0.13275146484375
+      },
+      {
+        "sample_id": "00299",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08034012608121976,
+        "sam_area_percent": 0.6689453125
+      },
+      {
+        "sample_id": "00300",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.06529580033995273,
+        "sam_area_percent": 0.48065185546875
+      },
+      {
+        "sample_id": "00364",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09212376933895922,
+        "sam_area_percent": 0.03997802734375
+      },
+      {
+        "sample_id": "00370",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.0966183574879227,
+        "sam_area_percent": 0.054931640625
+      },
+      {
+        "sample_id": "00387",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09848484848484848,
+        "sam_area_percent": 0.04364013671875
+      },
+      {
+        "sample_id": "00395",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.03387096774193549,
+        "sam_area_percent": 0.0640869140625
+      },
+      {
+        "sample_id": "00419",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.07255469755469755,
+        "sam_area_percent": 0.13763427734375
+      },
+      {
+        "sample_id": "00429",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.07714696496826455,
+        "sam_area_percent": 0.67138671875
+      },
+      {
+        "sample_id": "00467",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09588681446907818,
+        "sam_area_percent": 1.00311279296875
+      },
+      {
+        "sample_id": "00493",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08648648648648649,
+        "sam_area_percent": 0.048828125
+      },
+      {
+        "sample_id": "00510",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09768211920529801,
+        "sam_area_percent": 0.0360107421875
+      },
+      {
+        "sample_id": "00515",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09573593864134404,
+        "sam_area_percent": 0.63995361328125
+      },
+      {
+        "sample_id": "00548",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.020898133748055988,
+        "sam_area_percent": 0.06561279296875
+      },
+      {
+        "sample_id": "00570",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.0918009810791871,
+        "sam_area_percent": 0.03997802734375
+      },
+      {
+        "sample_id": "00573",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09919249236141423,
+        "sam_area_percent": 0.27740478515625
+      },
+      {
+        "sample_id": "00576",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09004127966976264,
+        "sam_area_percent": 0.10650634765625
+      },
+      {
+        "sample_id": "00114",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.09808781869688385,
+        "sam_area_percent": 0.25360107421875
+      },
+      {
+        "sample_id": "00175",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.09601081812035159,
+        "sam_area_percent": 0.0433349609375
+      },
+      {
+        "sample_id": "00224",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.0658008658008658,
+        "sam_area_percent": 0.23193359375
+      },
+      {
+        "sample_id": "00297",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.0671796645339789,
+        "sam_area_percent": 0.23712158203125
+      },
+      {
+        "sample_id": "00454",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.07185990338164251,
+        "sam_area_percent": 0.145263671875
+      },
+      {
+        "sample_id": "00563",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.0740072202166065,
+        "sam_area_percent": 0.2252197265625
+      }
+    ],
+    "sam_area_below_0_1_percent_of_image": [
+      {
+        "sample_id": "00010",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.18860759493670887,
+        "sam_area_percent": 0.04547119140625
+      },
+      {
+        "sample_id": "00012",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1110260336906585,
+        "sam_area_percent": 0.04425048828125
+      },
+      {
+        "sample_id": "00021",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.17827004219409281,
+        "sam_area_percent": 0.05157470703124999
+      },
+      {
+        "sample_id": "00033",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.15765352887259396,
+        "sam_area_percent": 0.052490234375
+      },
+      {
+        "sample_id": "00044",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.39097744360902253,
+        "sam_area_percent": 0.079345703125
+      },
+      {
+        "sample_id": "00045",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1133122028526149,
+        "sam_area_percent": 0.04364013671875
+      },
+      {
+        "sample_id": "00046",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.19105312208760486,
+        "sam_area_percent": 0.06256103515625
+      },
+      {
+        "sample_id": "00068",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1546572934973638,
+        "sam_area_percent": 0.05371093750000001
+      },
+      {
+        "sample_id": "00072",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.169849931787176,
+        "sam_area_percent": 0.07598876953125
+      },
+      {
+        "sample_id": "00074",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.030325334903577212,
+        "sam_area_percent": 0.0628662109375
+      },
+      {
+        "sample_id": "00079",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.2596026490066225,
+        "sam_area_percent": 0.05981445312500001
+      },
+      {
+        "sample_id": "00101",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.11757857974388825,
+        "sam_area_percent": 0.03082275390625
+      },
+      {
+        "sample_id": "00106",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.059147180192572216,
+        "sam_area_percent": 0.0262451171875
+      },
+      {
+        "sample_id": "00116",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.12395929694727105,
+        "sam_area_percent": 0.0408935546875
+      },
+      {
+        "sample_id": "00121",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3754325259515571,
+        "sam_area_percent": 0.06622314453125
+      },
+      {
+        "sample_id": "00126",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.22897196261682243,
+        "sam_area_percent": 0.029907226562500003
+      },
+      {
+        "sample_id": "00127",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.13229571984435798,
+        "sam_area_percent": 0.0726318359375
+      },
+      {
+        "sample_id": "00138",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.29697766097240474,
+        "sam_area_percent": 0.0689697265625
+      },
+      {
+        "sample_id": "00143",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.13805309734513274,
+        "sam_area_percent": 0.0238037109375
+      },
+      {
+        "sample_id": "00160",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3130434782608696,
+        "sam_area_percent": 0.0439453125
+      },
+      {
+        "sample_id": "00171",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.12737127371273713,
+        "sam_area_percent": 0.057373046875
+      },
+      {
+        "sample_id": "00174",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.23876765083440307,
+        "sam_area_percent": 0.05676269531250001
+      },
+      {
+        "sample_id": "00216",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1245626312106368,
+        "sam_area_percent": 0.0543212890625
+      },
+      {
+        "sample_id": "00229",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.10468227424749164,
+        "sam_area_percent": 0.09552001953125
+      },
+      {
+        "sample_id": "00233",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.0945179584120983,
+        "sam_area_percent": 0.030517578125
+      },
+      {
+        "sample_id": "00236",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.458128078817734,
+        "sam_area_percent": 0.05676269531250001
+      },
+      {
+        "sample_id": "00239",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1327990841442473,
+        "sam_area_percent": 0.07080078125
+      },
+      {
+        "sample_id": "00250",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.2538787023977433,
+        "sam_area_percent": 0.054931640625
+      },
+      {
+        "sample_id": "00251",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1017191977077364,
+        "sam_area_percent": 0.0433349609375
+      },
+      {
+        "sample_id": "00252",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.24338624338624337,
+        "sam_area_percent": 0.05615234374999999
+      },
+      {
+        "sample_id": "00255",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.04451328876569379,
+        "sam_area_percent": 0.08331298828125
+      },
+      {
+        "sample_id": "00279",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08115358819584172,
+        "sam_area_percent": 0.03692626953125
+      },
+      {
+        "sample_id": "00287",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.11646586345381527,
+        "sam_area_percent": 0.0177001953125
+      },
+      {
+        "sample_id": "00290",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.36089238845144356,
+        "sam_area_percent": 0.08392333984375
+      },
+      {
+        "sample_id": "00292",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.10831721470019343,
+        "sam_area_percent": 0.0341796875
+      },
+      {
+        "sample_id": "00294",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.06836248012718601,
+        "sam_area_percent": 0.03936767578125
+      },
+      {
+        "sample_id": "00312",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3546666666666667,
+        "sam_area_percent": 0.0811767578125
+      },
+      {
+        "sample_id": "00313",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.30161054172767204,
+        "sam_area_percent": 0.0628662109375
+      },
+      {
+        "sample_id": "00324",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.10209424083769633,
+        "sam_area_percent": 0.047607421875
+      },
+      {
+        "sample_id": "00329",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.2862644415917843,
+        "sam_area_percent": 0.06805419921875
+      },
+      {
+        "sample_id": "00331",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.22087205146533237,
+        "sam_area_percent": 0.09429931640625
+      },
+      {
+        "sample_id": "00341",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.17322175732217573,
+        "sam_area_percent": 0.06317138671875
+      },
+      {
+        "sample_id": "00360",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3508997429305913,
+        "sam_area_percent": 0.08331298828125
+      },
+      {
+        "sample_id": "00361",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3417910447761194,
+        "sam_area_percent": 0.06988525390625
+      },
+      {
+        "sample_id": "00364",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09212376933895922,
+        "sam_area_percent": 0.03997802734375
+      },
+      {
+        "sample_id": "00370",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.0966183574879227,
+        "sam_area_percent": 0.054931640625
+      },
+      {
+        "sample_id": "00377",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.34026745913818723,
+        "sam_area_percent": 0.06988525390625
+      },
+      {
+        "sample_id": "00384",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.10801630434782608,
+        "sam_area_percent": 0.04852294921875
+      },
+      {
+        "sample_id": "00387",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09848484848484848,
+        "sam_area_percent": 0.04364013671875
+      },
+      {
+        "sample_id": "00388",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.12874583795782463,
+        "sam_area_percent": 0.035400390625
+      },
+      {
+        "sample_id": "00395",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.03387096774193549,
+        "sam_area_percent": 0.0640869140625
+      },
+      {
+        "sample_id": "00398",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3249336870026525,
+        "sam_area_percent": 0.07476806640625
+      },
+      {
+        "sample_id": "00405",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.24332810047095763,
+        "sam_area_percent": 0.04730224609375
+      },
+      {
+        "sample_id": "00406",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1743119266055046,
+        "sam_area_percent": 0.069580078125
+      },
+      {
+        "sample_id": "00408",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.15498938428874734,
+        "sam_area_percent": 0.02227783203125
+      },
+      {
+        "sample_id": "00421",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.24068767908309455,
+        "sam_area_percent": 0.025634765625
+      },
+      {
+        "sample_id": "00426",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.348159509202454,
+        "sam_area_percent": 0.06927490234375
+      },
+      {
+        "sample_id": "00442",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.15163528245787908,
+        "sam_area_percent": 0.0933837890625
+      },
+      {
+        "sample_id": "00450",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.13751263902932254,
+        "sam_area_percent": 0.04150390625
+      },
+      {
+        "sample_id": "00461",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.11894273127753303,
+        "sam_area_percent": 0.032958984375
+      },
+      {
+        "sample_id": "00477",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.15898058252427186,
+        "sam_area_percent": 0.03997802734375
+      },
+      {
+        "sample_id": "00489",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1574608408903545,
+        "sam_area_percent": 0.05828857421875001
+      },
+      {
+        "sample_id": "00493",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.08648648648648649,
+        "sam_area_percent": 0.048828125
+      },
+      {
+        "sample_id": "00509",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.27312775330396477,
+        "sam_area_percent": 0.05676269531250001
+      },
+      {
+        "sample_id": "00510",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.09768211920529801,
+        "sam_area_percent": 0.0360107421875
+      },
+      {
+        "sample_id": "00538",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.12037037037037036,
+        "sam_area_percent": 0.04364013671875
+      },
+      {
+        "sample_id": "00546",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.15328467153284672,
+        "sam_area_percent": 0.08331298828125
+      },
+      {
+        "sample_id": "00548",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.020898133748055988,
+        "sam_area_percent": 0.06561279296875
+      },
+      {
+        "sample_id": "00557",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.35375494071146246,
+        "sam_area_percent": 0.05462646484374999
+      },
+      {
+        "sample_id": "00559",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.18285331547220363,
+        "sam_area_percent": 0.08331298828125
+      },
+      {
+        "sample_id": "00570",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.0918009810791871,
+        "sam_area_percent": 0.03997802734375
+      },
+      {
+        "sample_id": "00579",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.1822064056939502,
+        "sam_area_percent": 0.078125
+      },
+      {
+        "sample_id": "00582",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3121761658031088,
+        "sam_area_percent": 0.07354736328125
+      },
+      {
+        "sample_id": "00588",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.14552736982643524,
+        "sam_area_percent": 0.0665283203125
+      },
+      {
+        "sample_id": "00595",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.3012232415902141,
+        "sam_area_percent": 0.06011962890625
+      },
+      {
+        "sample_id": "00613",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.19905956112852666,
+        "sam_area_percent": 0.03875732421875
+      },
+      {
+        "sample_id": "00614",
+        "split": "train",
+        "sam_to_thermal_area_ratio": 0.27628032345013476,
+        "sam_area_percent": 0.06256103515625
+      },
+      {
+        "sample_id": "00028",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.27388535031847133,
+        "sam_area_percent": 0.0262451171875
+      },
+      {
+        "sample_id": "00061",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.10097232610321616,
+        "sam_area_percent": 0.04119873046875
+      },
+      {
+        "sample_id": "00089",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.6526315789473685,
+        "sam_area_percent": 0.037841796875
+      },
+      {
+        "sample_id": "00091",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.2191142191142191,
+        "sam_area_percent": 0.0286865234375
+      },
+      {
+        "sample_id": "00146",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.6403326403326404,
+        "sam_area_percent": 0.093994140625
+      },
+      {
+        "sample_id": "00175",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.09601081812035159,
+        "sam_area_percent": 0.0433349609375
+      },
+      {
+        "sample_id": "00258",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.26660914581535805,
+        "sam_area_percent": 0.09429931640625
+      },
+      {
+        "sample_id": "00334",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.178743961352657,
+        "sam_area_percent": 0.05645751953125
+      },
+      {
+        "sample_id": "00335",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.4117647058823529,
+        "sam_area_percent": 0.04486083984375
+      },
+      {
+        "sample_id": "00433",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.1812933025404157,
+        "sam_area_percent": 0.0958251953125
+      },
+      {
+        "sample_id": "00447",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 1.0326797385620916,
+        "sam_area_percent": 0.0482177734375
+      },
+      {
+        "sample_id": "00486",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.29545454545454547,
+        "sam_area_percent": 0.05950927734375
+      },
+      {
+        "sample_id": "00495",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.42947368421052634,
+        "sam_area_percent": 0.06225585937499999
+      },
+      {
+        "sample_id": "00504",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.15384615384615385,
+        "sam_area_percent": 0.09521484375
+      },
+      {
+        "sample_id": "00593",
+        "split": "validation",
+        "sam_to_thermal_area_ratio": 0.403921568627451,
+        "sam_area_percent": 0.09429931640625
+      }
+    ],
+    "thermal_nonempty_but_sam_empty": []
+  },
+  "flagged_samples_by_split": {
+    "sam_retains_less_than_10_percent_of_thermal": {
+      "train": [
+        {
+          "sample_id": "00037",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.049429657794676805,
+          "sam_area_percent": 0.24200439453125
+        },
+        {
+          "sample_id": "00074",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.030325334903577212,
+          "sam_area_percent": 0.0628662109375
+        },
+        {
+          "sample_id": "00092",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.07311648596052266,
+          "sam_area_percent": 0.1605224609375
+        },
+        {
+          "sample_id": "00106",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.059147180192572216,
+          "sam_area_percent": 0.0262451171875
+        },
+        {
+          "sample_id": "00156",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.06603433785568495,
+          "sam_area_percent": 0.1678466796875
+        },
+        {
+          "sample_id": "00170",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.04460854169365635,
+          "sam_area_percent": 0.31524658203125
+        },
+        {
+          "sample_id": "00192",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08594933968391427,
+          "sam_area_percent": 0.12115478515625001
+        },
+        {
+          "sample_id": "00233",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.0945179584120983,
+          "sam_area_percent": 0.030517578125
+        },
+        {
+          "sample_id": "00241",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.07947488404999607,
+          "sam_area_percent": 0.30853271484375
+        },
+        {
+          "sample_id": "00255",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.04451328876569379,
+          "sam_area_percent": 0.08331298828125
+        },
+        {
+          "sample_id": "00265",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.05237925432861841,
+          "sam_area_percent": 0.40344238281249994
+        },
+        {
+          "sample_id": "00279",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08115358819584172,
+          "sam_area_percent": 0.03692626953125
+        },
+        {
+          "sample_id": "00294",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.06836248012718601,
+          "sam_area_percent": 0.03936767578125
+        },
+        {
+          "sample_id": "00296",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08861275208800162,
+          "sam_area_percent": 0.13275146484375
+        },
+        {
+          "sample_id": "00299",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08034012608121976,
+          "sam_area_percent": 0.6689453125
+        },
+        {
+          "sample_id": "00300",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.06529580033995273,
+          "sam_area_percent": 0.48065185546875
+        },
+        {
+          "sample_id": "00364",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09212376933895922,
+          "sam_area_percent": 0.03997802734375
+        },
+        {
+          "sample_id": "00370",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.0966183574879227,
+          "sam_area_percent": 0.054931640625
+        },
+        {
+          "sample_id": "00387",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09848484848484848,
+          "sam_area_percent": 0.04364013671875
+        },
+        {
+          "sample_id": "00395",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.03387096774193549,
+          "sam_area_percent": 0.0640869140625
+        },
+        {
+          "sample_id": "00419",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.07255469755469755,
+          "sam_area_percent": 0.13763427734375
+        },
+        {
+          "sample_id": "00429",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.07714696496826455,
+          "sam_area_percent": 0.67138671875
+        },
+        {
+          "sample_id": "00467",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09588681446907818,
+          "sam_area_percent": 1.00311279296875
+        },
+        {
+          "sample_id": "00493",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08648648648648649,
+          "sam_area_percent": 0.048828125
+        },
+        {
+          "sample_id": "00510",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09768211920529801,
+          "sam_area_percent": 0.0360107421875
+        },
+        {
+          "sample_id": "00515",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09573593864134404,
+          "sam_area_percent": 0.63995361328125
+        },
+        {
+          "sample_id": "00548",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.020898133748055988,
+          "sam_area_percent": 0.06561279296875
+        },
+        {
+          "sample_id": "00570",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.0918009810791871,
+          "sam_area_percent": 0.03997802734375
+        },
+        {
+          "sample_id": "00573",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09919249236141423,
+          "sam_area_percent": 0.27740478515625
+        },
+        {
+          "sample_id": "00576",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09004127966976264,
+          "sam_area_percent": 0.10650634765625
+        }
+      ],
+      "validation": [
+        {
+          "sample_id": "00114",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.09808781869688385,
+          "sam_area_percent": 0.25360107421875
+        },
+        {
+          "sample_id": "00175",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.09601081812035159,
+          "sam_area_percent": 0.0433349609375
+        },
+        {
+          "sample_id": "00224",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.0658008658008658,
+          "sam_area_percent": 0.23193359375
+        },
+        {
+          "sample_id": "00297",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.0671796645339789,
+          "sam_area_percent": 0.23712158203125
+        },
+        {
+          "sample_id": "00454",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.07185990338164251,
+          "sam_area_percent": 0.145263671875
+        },
+        {
+          "sample_id": "00563",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.0740072202166065,
+          "sam_area_percent": 0.2252197265625
+        }
+      ]
+    },
+    "sam_area_below_0_1_percent_of_image": {
+      "train": [
+        {
+          "sample_id": "00010",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.18860759493670887,
+          "sam_area_percent": 0.04547119140625
+        },
+        {
+          "sample_id": "00012",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1110260336906585,
+          "sam_area_percent": 0.04425048828125
+        },
+        {
+          "sample_id": "00021",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.17827004219409281,
+          "sam_area_percent": 0.05157470703124999
+        },
+        {
+          "sample_id": "00033",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.15765352887259396,
+          "sam_area_percent": 0.052490234375
+        },
+        {
+          "sample_id": "00044",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.39097744360902253,
+          "sam_area_percent": 0.079345703125
+        },
+        {
+          "sample_id": "00045",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1133122028526149,
+          "sam_area_percent": 0.04364013671875
+        },
+        {
+          "sample_id": "00046",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.19105312208760486,
+          "sam_area_percent": 0.06256103515625
+        },
+        {
+          "sample_id": "00068",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1546572934973638,
+          "sam_area_percent": 0.05371093750000001
+        },
+        {
+          "sample_id": "00072",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.169849931787176,
+          "sam_area_percent": 0.07598876953125
+        },
+        {
+          "sample_id": "00074",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.030325334903577212,
+          "sam_area_percent": 0.0628662109375
+        },
+        {
+          "sample_id": "00079",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.2596026490066225,
+          "sam_area_percent": 0.05981445312500001
+        },
+        {
+          "sample_id": "00101",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.11757857974388825,
+          "sam_area_percent": 0.03082275390625
+        },
+        {
+          "sample_id": "00106",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.059147180192572216,
+          "sam_area_percent": 0.0262451171875
+        },
+        {
+          "sample_id": "00116",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.12395929694727105,
+          "sam_area_percent": 0.0408935546875
+        },
+        {
+          "sample_id": "00121",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3754325259515571,
+          "sam_area_percent": 0.06622314453125
+        },
+        {
+          "sample_id": "00126",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.22897196261682243,
+          "sam_area_percent": 0.029907226562500003
+        },
+        {
+          "sample_id": "00127",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.13229571984435798,
+          "sam_area_percent": 0.0726318359375
+        },
+        {
+          "sample_id": "00138",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.29697766097240474,
+          "sam_area_percent": 0.0689697265625
+        },
+        {
+          "sample_id": "00143",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.13805309734513274,
+          "sam_area_percent": 0.0238037109375
+        },
+        {
+          "sample_id": "00160",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3130434782608696,
+          "sam_area_percent": 0.0439453125
+        },
+        {
+          "sample_id": "00171",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.12737127371273713,
+          "sam_area_percent": 0.057373046875
+        },
+        {
+          "sample_id": "00174",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.23876765083440307,
+          "sam_area_percent": 0.05676269531250001
+        },
+        {
+          "sample_id": "00216",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1245626312106368,
+          "sam_area_percent": 0.0543212890625
+        },
+        {
+          "sample_id": "00229",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.10468227424749164,
+          "sam_area_percent": 0.09552001953125
+        },
+        {
+          "sample_id": "00233",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.0945179584120983,
+          "sam_area_percent": 0.030517578125
+        },
+        {
+          "sample_id": "00236",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.458128078817734,
+          "sam_area_percent": 0.05676269531250001
+        },
+        {
+          "sample_id": "00239",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1327990841442473,
+          "sam_area_percent": 0.07080078125
+        },
+        {
+          "sample_id": "00250",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.2538787023977433,
+          "sam_area_percent": 0.054931640625
+        },
+        {
+          "sample_id": "00251",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1017191977077364,
+          "sam_area_percent": 0.0433349609375
+        },
+        {
+          "sample_id": "00252",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.24338624338624337,
+          "sam_area_percent": 0.05615234374999999
+        },
+        {
+          "sample_id": "00255",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.04451328876569379,
+          "sam_area_percent": 0.08331298828125
+        },
+        {
+          "sample_id": "00279",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08115358819584172,
+          "sam_area_percent": 0.03692626953125
+        },
+        {
+          "sample_id": "00287",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.11646586345381527,
+          "sam_area_percent": 0.0177001953125
+        },
+        {
+          "sample_id": "00290",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.36089238845144356,
+          "sam_area_percent": 0.08392333984375
+        },
+        {
+          "sample_id": "00292",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.10831721470019343,
+          "sam_area_percent": 0.0341796875
+        },
+        {
+          "sample_id": "00294",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.06836248012718601,
+          "sam_area_percent": 0.03936767578125
+        },
+        {
+          "sample_id": "00312",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3546666666666667,
+          "sam_area_percent": 0.0811767578125
+        },
+        {
+          "sample_id": "00313",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.30161054172767204,
+          "sam_area_percent": 0.0628662109375
+        },
+        {
+          "sample_id": "00324",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.10209424083769633,
+          "sam_area_percent": 0.047607421875
+        },
+        {
+          "sample_id": "00329",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.2862644415917843,
+          "sam_area_percent": 0.06805419921875
+        },
+        {
+          "sample_id": "00331",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.22087205146533237,
+          "sam_area_percent": 0.09429931640625
+        },
+        {
+          "sample_id": "00341",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.17322175732217573,
+          "sam_area_percent": 0.06317138671875
+        },
+        {
+          "sample_id": "00360",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3508997429305913,
+          "sam_area_percent": 0.08331298828125
+        },
+        {
+          "sample_id": "00361",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3417910447761194,
+          "sam_area_percent": 0.06988525390625
+        },
+        {
+          "sample_id": "00364",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09212376933895922,
+          "sam_area_percent": 0.03997802734375
+        },
+        {
+          "sample_id": "00370",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.0966183574879227,
+          "sam_area_percent": 0.054931640625
+        },
+        {
+          "sample_id": "00377",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.34026745913818723,
+          "sam_area_percent": 0.06988525390625
+        },
+        {
+          "sample_id": "00384",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.10801630434782608,
+          "sam_area_percent": 0.04852294921875
+        },
+        {
+          "sample_id": "00387",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09848484848484848,
+          "sam_area_percent": 0.04364013671875
+        },
+        {
+          "sample_id": "00388",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.12874583795782463,
+          "sam_area_percent": 0.035400390625
+        },
+        {
+          "sample_id": "00395",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.03387096774193549,
+          "sam_area_percent": 0.0640869140625
+        },
+        {
+          "sample_id": "00398",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3249336870026525,
+          "sam_area_percent": 0.07476806640625
+        },
+        {
+          "sample_id": "00405",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.24332810047095763,
+          "sam_area_percent": 0.04730224609375
+        },
+        {
+          "sample_id": "00406",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1743119266055046,
+          "sam_area_percent": 0.069580078125
+        },
+        {
+          "sample_id": "00408",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.15498938428874734,
+          "sam_area_percent": 0.02227783203125
+        },
+        {
+          "sample_id": "00421",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.24068767908309455,
+          "sam_area_percent": 0.025634765625
+        },
+        {
+          "sample_id": "00426",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.348159509202454,
+          "sam_area_percent": 0.06927490234375
+        },
+        {
+          "sample_id": "00442",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.15163528245787908,
+          "sam_area_percent": 0.0933837890625
+        },
+        {
+          "sample_id": "00450",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.13751263902932254,
+          "sam_area_percent": 0.04150390625
+        },
+        {
+          "sample_id": "00461",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.11894273127753303,
+          "sam_area_percent": 0.032958984375
+        },
+        {
+          "sample_id": "00477",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.15898058252427186,
+          "sam_area_percent": 0.03997802734375
+        },
+        {
+          "sample_id": "00489",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1574608408903545,
+          "sam_area_percent": 0.05828857421875001
+        },
+        {
+          "sample_id": "00493",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.08648648648648649,
+          "sam_area_percent": 0.048828125
+        },
+        {
+          "sample_id": "00509",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.27312775330396477,
+          "sam_area_percent": 0.05676269531250001
+        },
+        {
+          "sample_id": "00510",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.09768211920529801,
+          "sam_area_percent": 0.0360107421875
+        },
+        {
+          "sample_id": "00538",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.12037037037037036,
+          "sam_area_percent": 0.04364013671875
+        },
+        {
+          "sample_id": "00546",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.15328467153284672,
+          "sam_area_percent": 0.08331298828125
+        },
+        {
+          "sample_id": "00548",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.020898133748055988,
+          "sam_area_percent": 0.06561279296875
+        },
+        {
+          "sample_id": "00557",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.35375494071146246,
+          "sam_area_percent": 0.05462646484374999
+        },
+        {
+          "sample_id": "00559",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.18285331547220363,
+          "sam_area_percent": 0.08331298828125
+        },
+        {
+          "sample_id": "00570",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.0918009810791871,
+          "sam_area_percent": 0.03997802734375
+        },
+        {
+          "sample_id": "00579",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.1822064056939502,
+          "sam_area_percent": 0.078125
+        },
+        {
+          "sample_id": "00582",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3121761658031088,
+          "sam_area_percent": 0.07354736328125
+        },
+        {
+          "sample_id": "00588",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.14552736982643524,
+          "sam_area_percent": 0.0665283203125
+        },
+        {
+          "sample_id": "00595",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.3012232415902141,
+          "sam_area_percent": 0.06011962890625
+        },
+        {
+          "sample_id": "00613",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.19905956112852666,
+          "sam_area_percent": 0.03875732421875
+        },
+        {
+          "sample_id": "00614",
+          "split": "train",
+          "sam_to_thermal_area_ratio": 0.27628032345013476,
+          "sam_area_percent": 0.06256103515625
+        }
+      ],
+      "validation": [
+        {
+          "sample_id": "00028",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.27388535031847133,
+          "sam_area_percent": 0.0262451171875
+        },
+        {
+          "sample_id": "00061",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.10097232610321616,
+          "sam_area_percent": 0.04119873046875
+        },
+        {
+          "sample_id": "00089",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.6526315789473685,
+          "sam_area_percent": 0.037841796875
+        },
+        {
+          "sample_id": "00091",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.2191142191142191,
+          "sam_area_percent": 0.0286865234375
+        },
+        {
+          "sample_id": "00146",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.6403326403326404,
+          "sam_area_percent": 0.093994140625
+        },
+        {
+          "sample_id": "00175",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.09601081812035159,
+          "sam_area_percent": 0.0433349609375
+        },
+        {
+          "sample_id": "00258",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.26660914581535805,
+          "sam_area_percent": 0.09429931640625
+        },
+        {
+          "sample_id": "00334",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.178743961352657,
+          "sam_area_percent": 0.05645751953125
+        },
+        {
+          "sample_id": "00335",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.4117647058823529,
+          "sam_area_percent": 0.04486083984375
+        },
+        {
+          "sample_id": "00433",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.1812933025404157,
+          "sam_area_percent": 0.0958251953125
+        },
+        {
+          "sample_id": "00447",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 1.0326797385620916,
+          "sam_area_percent": 0.0482177734375
+        },
+        {
+          "sample_id": "00486",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.29545454545454547,
+          "sam_area_percent": 0.05950927734375
+        },
+        {
+          "sample_id": "00495",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.42947368421052634,
+          "sam_area_percent": 0.06225585937499999
+        },
+        {
+          "sample_id": "00504",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.15384615384615385,
+          "sam_area_percent": 0.09521484375
+        },
+        {
+          "sample_id": "00593",
+          "split": "validation",
+          "sam_to_thermal_area_ratio": 0.403921568627451,
+          "sam_area_percent": 0.09429931640625
+        }
+      ]
+    },
+    "thermal_nonempty_but_sam_empty": {
+      "train": [],
+      "validation": []
+    }
+  }
+}

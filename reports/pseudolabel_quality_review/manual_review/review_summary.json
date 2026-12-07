@@ -1,0 +1,52 @@
+{
+  "review_status": "not_started",
+  "sample_count": 15,
+  "reviewed_count": 0,
+  "preliminary_observation_count": 15,
+  "review_category_counts": {
+    "GOOD_MASK": 0,
+    "UNDER_SEGMENTED": 0,
+    "FALSE_POSITIVE": 0,
+    "UNCERTAIN": 0,
+    "SMOKE_DOMINATED": 0,
+    "UNREVIEWED": 15
+  },
+  "correction_required_counts": {
+    "true": 0,
+    "false": 0,
+    "unreviewed": 15
+  },
+  "by_split": {
+    "train": {
+      "sample_count": 14,
+      "preliminary_observation_count": 14,
+      "review_category_counts": {
+        "GOOD_MASK": 0,
+        "UNDER_SEGMENTED": 0,
+        "FALSE_POSITIVE": 0,
+        "UNCERTAIN": 0,
+        "SMOKE_DOMINATED": 0,
+        "UNREVIEWED": 14
+      }
+    },
+    "validation": {
+      "sample_count": 1,
+      "preliminary_observation_count": 1,
+      "review_category_counts": {
+        "GOOD_MASK": 0,
+        "UNDER_SEGMENTED": 0,
+        "FALSE_POSITIVE": 0,
+        "UNCERTAIN": 0,
+        "SMOKE_DOMINATED": 0,
+        "UNREVIEWED": 1
+      }
+    }
+  },
+  "included_splits": [
+    "train",
+    "validation"
+  ],
+  "excluded_splits": [
+    "test"
+  ]
+}

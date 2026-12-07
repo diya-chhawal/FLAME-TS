@@ -623,13 +623,11 @@ The best development checkpoint was obtained at epoch 39.
 
 The gap between training and development performance indicates overfitting.
 
+These development IoU/Dice values are historical training logs from the previous all-sample per-image metric, where both-empty images received a score of 1. They are not directly comparable with the validation-only report below and should not be read as Fire-only performance.
+
 ### Frozen Test Results
 
-The epoch-39 checkpoint was evaluated on the original frozen test set.
-
-Threshold evaluation was performed at values from 0.1 to 0.9.
-
-The predetermined 0.5 threshold is retained as the main reported result because it was not selected using test data.
+The epoch-39 checkpoint was evaluated on the original frozen test set at the predetermined 0.5 threshold. These historical test results are retained as a frozen baseline and must not be used to select a threshold or checkpoint.
 
 | Metric                                 |  Result |
 | -------------------------------------- | ------: |
@@ -650,6 +648,37 @@ The Fire-only IoU of approximately 0.0064 indicates a severe generalization fail
 The model performs substantially worse on the frozen test set than on the development split.
 
 Therefore, the current PIDNet-S checkpoint should be considered an unsuccessful generalization baseline, not a completed wildfire segmentation solution.
+
+### Validation-Only Threshold Selection
+
+Use the development manifest created from the original training partition:
+
+```text
+reports/phase3_split/dev_manifest.csv
+```
+
+`scripts/evaluate_thresholds.py` only accepts the `dev` or `validation` split tags; `test` is not an allowed selection split. The default command below reads `dev_manifest.csv` with the `dev` tag, uses the existing `best.pt` checkpoint without changing it, selects the threshold with the highest Fire-only Dice, and writes all candidate metrics to `reports/pidnet_dev_evaluation.json`. Ties prefer a threshold closest to 0.5, then the higher threshold.
+
+The report keeps metrics separate:
+
+- Fire-only per-image IoU and Dice.
+- No Fire image-level false-positive rate (any predicted foreground) and pixel-level false-positive rate.
+- Global pixel precision, recall, IoU, and Dice from aggregate TP/FP/FN/TN counts.
+- Per-image macro IoU and Dice, excluding only both-empty image pairs.
+- Empty ground-truth, empty-prediction, and both-empty counts, overall and by label.
+
+Global pixel IoU/Dice do not count true negatives, so correct empty No Fire pixels cannot increase Fire segmentation scores. Both-empty images are excluded from per-image means and reported separately. An empty target with a non-empty prediction remains a zero-scoring per-image false positive.
+
+For the current epoch-39 checkpoint, the dev-only run selected threshold 0.2 by Fire-only Dice (0.29278). At that threshold, Fire-only IoU was 0.21368 and the No Fire image-level false-positive rate was 0/12. The complete metrics are in `reports/pidnet_dev_evaluation.json`.
+
+Run from the repository root in PowerShell:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\evaluate_thresholds.py --manifest reports\phase3_split\dev_manifest.csv --split dev --checkpoint checkpoints\pidnet_flame3\best.pt --selection-metric fire_dice --output reports\pidnet_dev_evaluation.json
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py"
+```
+
+To select using Fire-only IoU instead, set `--selection-metric fire_iou`. The script records the resolved manifest and checkpoint paths, checkpoint epoch, candidate thresholds, selection metric, device, and results in its JSON output. It does not evaluate the frozen test manifest.
 
 ---
 
